@@ -1,0 +1,9 @@
+node_modules/
+node-v*/
+node.tar.xz
+build/
+.gradle/
+__pycache__/
+*.pyc
+*.keystore
+*.jks
